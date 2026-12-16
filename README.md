@@ -28,8 +28,6 @@ no fim desta página).*
 | Jaster na abertura | Conversa em Salgin |
 | ![Resultado da batalha](imagens/fotos/09_batalha.jpg) | ![Menu de aliados](imagens/fotos/10_aliados.jpg) |
 | Resultado da batalha | Menu de aliados |
-| ![Menu de itens](imagens/fotos/03.jpg) | |
-| Menu de itens | |
 
 ## 📥 Download
 
