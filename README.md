@@ -22,10 +22,14 @@ no fim desta página).*
 
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/01.jpg) | ![Cena da abertura](imagens/fotos/02.jpg) |
-| Tela de título | Cena da abertura |
-| ![Menu de itens](imagens/fotos/03.jpg) | ![Resultado da batalha](imagens/fotos/04.jpg) |
-| Menu de itens | Resultado da batalha |
+| ![Escolha de idioma](imagens/fotos/05_idioma.jpg) | ![Tela de título](imagens/fotos/06_titulo.jpg) |
+| Escolha de idioma | Tela de título |
+| ![Jaster na abertura](imagens/fotos/07_abertura.jpg) | ![Conversa em Salgin](imagens/fotos/08_conversa.jpg) |
+| Jaster na abertura | Conversa em Salgin |
+| ![Resultado da batalha](imagens/fotos/09_batalha.jpg) | ![Menu de aliados](imagens/fotos/10_aliados.jpg) |
+| Resultado da batalha | Menu de aliados |
+| ![Menu de itens](imagens/fotos/03.jpg) | |
+| Menu de itens | |
 
 ## 📥 Download
 
