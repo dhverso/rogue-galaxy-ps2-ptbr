@@ -43,7 +43,7 @@ o patch xdelta e o guia `LEIA-ME.txt`. Como instalar: veja **💾 Instalação**
 | Menus, mensagens de batalha e sistema | 100% |
 | Itens, armas, habilidades e inimigos, com descrições | 100% |
 | Missões de caçador, fábrica e Insectron | 100% |
-| Imagens com texto (título, menus, batalha, nomes de chefe, letreiros de lugar) | 118 texturas |
+| Imagens com texto (título, menus, batalha, bússola, nomes de chefe, letreiros de lugar) | 119 texturas |
 
 *São mais de 18 mil textos diferentes, e muitos aparecem em vários lugares do jogo.*
 
