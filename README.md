@@ -81,6 +81,9 @@ Se encontrar outra coisa em inglês, abra uma issue.
 Você precisa da sua **própria ISO** da versão **europeia** (PAL, SCES-54552). As versões americana e japonesa não servem.
 **Este projeto não distribui o jogo.**
 
+> **Nota:** a versão europeia foi escolhida porque a fonte dela já tem as letras com acento, e porque ela deixa escolher
+> entre 50 e 60 Hz ao abrir o jogo.
+
 | Arquivo esperado | Tamanho (bytes) | CRC32 | SHA-1 |
 |---|---|---|---|
 | Rogue Galaxy (Europe) (En,Fr,De,Es,It).iso | 8483405824 | `a074413a` | `284a216cf14d2ac51797c15246bd1a72f9ec09ef` |
