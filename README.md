@@ -1,4 +1,4 @@
-![Rogue Galaxy — Tradução PT-BR](imagens/banner.png)
+![Rogue Galaxy — Tradução PT-BR](imagens/banner_v2.png)
 
 # 🌠 Rogue Galaxy (PS2) — Tradução PT-BR
 
