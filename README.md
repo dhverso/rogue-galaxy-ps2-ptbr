@@ -22,8 +22,8 @@ no fim desta página).*
 
 | | |
 |---|---|
-| ![Escolha de idioma](imagens/fotos/05_idioma.jpg) | ![Tela de título](imagens/fotos/06_titulo.jpg) |
-| Escolha de idioma | Tela de título |
+| ![Tela de título](imagens/fotos/06_titulo.jpg) | ![Escolha de idioma](imagens/fotos/05_idioma.jpg) |
+| Tela de título | Escolha de idioma |
 | ![Jaster na abertura](imagens/fotos/07_abertura.jpg) | ![Conversa em Salgin](imagens/fotos/08_conversa.jpg) |
 | Jaster na abertura | Conversa em Salgin |
 | ![Resultado da batalha](imagens/fotos/09_batalha.jpg) | ![Menu de aliados](imagens/fotos/10_aliados.jpg) |
