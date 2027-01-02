@@ -12,7 +12,7 @@ Tradução de fã do **Rogue Galaxy** (PlayStation 2, versão europeia).
 **Tradução completa para o português do Brasil**, com menus, história, legendas das cenas, conversas, missões, itens,
 habilidades, inimigos, fábrica, Insectron e imagens com texto em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Sony ou a Level-5 (veja o aviso legal
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Sony ou a Level-5 (veja o aviso legal
 no fim desta página).*
 
 > ✅ O jogo inteiro está traduzido. Só os quadros ilustrados de tutorial ficaram em inglês (veja abaixo). Se achar algum
@@ -142,7 +142,7 @@ e o jeito de falar de cada personagem, medidos para caber nas caixas e testados 
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Sony Interactive Entertainment, a Level-5 ou qualquer outra empresa envolvida no jogo.
   O projeto não é oficial, nem aprovado ou apoiado por elas.
 - *Rogue Galaxy* e todos os nomes, marcas e personagens pertencem aos seus donos (© Sony Interactive Entertainment /
